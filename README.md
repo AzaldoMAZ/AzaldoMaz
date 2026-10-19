@@ -1,140 +1,126 @@
-# 👋 Hello, I'm Azaldo!
+# 👋 Hi, I'm Azaldo Mazibuko
 
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Cybersecurity+Specialist;Passionate+About+Network+Security;Always+Learning+New+Technologies)
-  
+
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Cybersecurity+Analyst;SOC+%7C+Threat+Detection+%7C+Incident+Response;Identity+%26+Access+Management;Security%2B+%7C+ISC2+CC+%7C+SC-900+%7C+AZ-900)
+
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azaldo-mazibuko)
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AzaldoMAZ)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azaldomazibuko65@gmail.com)
-  
+
 </div>
 
 ---
 
-## 🚀 About Me
+## 🛡️ About Me
 
-I'm a passionate **Network Engineer** and **Cybersecurity Enthusiast** dedicated to securing digital infrastructures and optimizing network performance. Currently pursuing advanced certifications and hands-on experience through various projects and internships.
+Cybersecurity analyst based in Johannesburg, focused on **security operations, threat detection and identity security**. I build hands-on SOC labs that simulate real attacks, detect them in a SIEM, automate the response and document every step the way an analyst would on the job.
 
-💼 **Current Role**: Security Analyst  - internship <br>
-🎯 **Focus Areas**: Network Security | Threat Analysis | Infrastructure Design  
-📚 **Learning Path**: Advanced Cisco Technologies | Penetration Testing | Cloud Security  
-🚀 **Mission**: Building secure, resilient network infrastructures
+- 💼 **Current role:** IAM and Application Security Analyst @ i-Curity Solutions
+- 🎓 **Studying:** BSc IT (Network Engineering), Richfield, final year (2026)
+- 🎯 **Focus:** SOC operations · Detection engineering · Incident response · IAM
+- 📚 **Next up:** Microsoft SC-200: Security Operations Analyst
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🏅 Certifications
 
 <div align="center">
 
-### 🌐 **Networking & Security**
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![ISC2 CC](https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-1F7A3D?style=for-the-badge)
+![SC-900](https://img.shields.io/badge/Microsoft-SC--900-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+**In progress:** Microsoft SC-200: Security Operations Analyst
+
+</div>
+
+---
+
+## 🛠️ Security Toolkit
+
+<div align="center">
+
+### 🔎 SIEM, SOAR & Detection
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata_IDS-EF3B2D?style=for-the-badge)
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Shuffle SOAR](https://img.shields.io/badge/Shuffle_SOAR-F85A3E?style=for-the-badge)
+
+### 🔐 Identity & Access
+![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![Aveksa](https://img.shields.io/badge/RSA_Aveksa-CC0000?style=for-the-badge)
+
+### 🌐 Network Security & Analysis
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 ![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white)
-![VPN](https://img.shields.io/badge/VPN-FF6B35?style=for-the-badge&logo=openvpn&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-### 💻 **Programming Languages**
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+### ⚙️ Scripting & Query
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-0078D4?style=for-the-badge)
+![SPL](https://img.shields.io/badge/SPL-000000?style=for-the-badge&logo=splunk&logoColor=white)
 
-### 🎨 **Web Technologies**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-
-### 🔧 **Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+### 📐 Frameworks
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C00000?style=for-the-badge)
+![NIST CSF](https://img.shields.io/badge/NIST_CSF_2.0-1F3A60?style=for-the-badge)
+![NIST 800-61](https://img.shields.io/badge/NIST_SP_800--61-1F3A60?style=for-the-badge)
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-005A9C?style=for-the-badge)
+![CIS Controls](https://img.shields.io/badge/CIS_Controls_v8-2E7D32?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🎯 Core Competencies
+## 🚩 Featured Security Projects
 
-<table>
-<tr>
-<td width="50%">
-
-### 🔒 **Cybersecurity**
-```yaml
-Web Security:
-  - Vulnerability Assessment
-  - Security Auditing
-  - Threat Detection
-  
-Network Security:
-  - Firewall Configuration
-  - Intrusion Detection
-  - Security Monitoring
-```
-
-</td>
-<td width="50%">
-
-### 🌐 **Networking**
-```yaml
-Network Management:
-  - Protocol Analysis
-  - Performance Optimization
-  - Infrastructure Design
-  
-Troubleshooting:
-  - Network Diagnostics
-  - Issue Resolution
-  - Root Cause Analysis
-```
-
-</td>
-</tr>
-</table>
+| Project | What it shows | Stack |
+|---|---|---|
+| 🔍 [**Splunk SOC Detection Lab**](https://github.com/AzaldoMAZ/Splunk-SOC-Detection-Lab-) | Simulated and detected Nmap scanning, Hydra brute force, a reverse shell and Mimikatz credential dumping; 5-panel SOC dashboard; Python IOC enrichment; mapped to MITRE ATT&CK | Splunk · Sysmon · Kali · Python |
+| ☁️ [**Azure SOC Lab: Brute-Force Detection & Automated Response**](https://github.com/AzaldoMAZ/Azure-SOC-Lab-Brute-Force-Detection-Automated-Response-) | 1.2M failed logons from 30+ countries; 3 tuned analytics rules cut 1,819 alerts to 33 incidents; Logic App playbook alerts Teams and email | Microsoft Sentinel · KQL · Logic Apps |
+| 🎣 [**Phishing Analysis & Automated IR Lab**](https://github.com/AzaldoMAZ/-Phishing-Analysis-Automated-Incident-Response-Lab-) | .eml header analysis (SPF/DKIM/DMARC), IOC enrichment with VirusTotal, AbuseIPDB and URLScan, Flask triage console, Shuffle SOAR response, quishing research, NIST IR playbook | Splunk · Python · Flask · Shuffle |
+| 🔐 [**Auth0 IAM Security Lab**](https://github.com/AzaldoMAZ/Auth0-IAM-Security-Lab) | 10-part build: RBAC, JWT and PKCE auth, step-up MFA, anomaly detection, automated account containment, PII-masked incident reports, secret scanning in CI, NIST/ISO/CIS mapping | Auth0 · FastAPI · React · GitHub Actions |
+| 📡 [**Network Intrusion Detection (CodeAlpha)**](https://github.com/AzaldoMAZ/CodeAlpha_ProjectName-) | Suricata IDS deployment analysing 3,881 network events, plus Python packet capture | Suricata · Python |
+| 🛡️ [**Oasis Infobyte Security Internship**](https://github.com/AzaldoMAZ/Oasis-tasked-based-intern-projects) | Wireshark traffic capture, Nmap reconnaissance, SQL injection exploitation, incident response | Wireshark · Nmap · Kali |
+| 🌐 [**Network Security Labs**](https://github.com/AzaldoMAZ/Cisco-packet-tracer-projects-) | Segmented networks with VLANs, inter-VLAN routing, ACLs, NAT, OSPF and EIGRP | Cisco Packet Tracer |
+| 🧪 [**TryHackMe SOC Labs**](https://github.com/AzaldoMAZ/Cybersec-journey-Tryhackme-Labs-) | Junior Security Analyst and SOC Fundamentals paths, Wireshark, tcpdump, Metasploit | TryHackMe |
 
 ---
 
-## 🚧 Current Projects & Experience
-
-<div align="center">
-
-### 📡 **Network Home Lab Project**
-*Building comprehensive network topologies with Cisco Packet Tracer*
-- **Scenarios**: DHCP, DNS, NAT, VLAN, STP, EIGRP, OSPF, ACLs
-- **Deliverables**: Network diagrams, .pkt files, configuration commands
-- **Focus**: Real-world network implementation and troubleshooting
-
-### 🛡️ **OIBSIP Cybersecurity Internship**  
-*Comprehensive cybersecurity project demonstrating practical security skills*
-- **Incident Response Simulation**: Threat detection and mitigation
-- **Security Analysis**: Vulnerability assessment and reporting
-- **Documentation**: Professional security protocols and procedures
-
-</div>
+## 🔁 How I Work a Lab
 
 ```mermaid
-graph TD
-    A[Network Design] --> B[Security Implementation]
-    B --> C[Threat Analysis]
-    C --> D[Incident Response]
-    D --> E[Documentation]
-    E --> A
-    
+graph LR
+    A[Simulate Attack] --> B[Collect Telemetry]
+    B --> C[Detect in SIEM]
+    C --> D[Enrich & Triage]
+    D --> E[Contain & Respond]
+    E --> F[Document & Map to MITRE]
+    F --> A
+
     style A fill:#ff6b6b
-    style B fill:#4ecdc4
-    style C fill:#45b7d1
-    style D fill:#96ceb4
-    style E fill:#ffeaa7
+    style B fill:#f4a261
+    style C fill:#4ecdc4
+    style D fill:#45b7d1
+    style E fill:#96ceb4
+    style F fill:#ffeaa7
 ```
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AzaldoMAZ&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzaldoMAZ&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzaldoMAZ&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
 
 <div align="center">
@@ -143,70 +129,29 @@ graph TD
 
 ---
 
-## 🎖️ Soft Skills & Leadership
+## 📈 Roadmap
 
-<div align="center">
+```text
+🎯 Now
+└── 🛡️ Microsoft SC-200: Security Operations Analyst
 
-| 💬 **Communication** | 🤝 **Teamwork** | 🧩 **Problem-Solving** | 📚 **Documentation** |
-|:---:|:---:|:---:|:---:|
-| Clear technical explanations | Collaborative project work | Creative solution finding | Comprehensive project docs |
-| Stakeholder presentations | Cross-functional teams | Root cause analysis | Knowledge sharing |
-
-</div>
-
----
-
-## 🌟 Featured Repository
-
-<div align="center">
-
-[![OIBSIP Cybersecurity](https://github-readme-stats.vercel.app/api/pin/?username=AzaldoMAZ&repo=OIBSIP&theme=tokyonight)](https://github.com/AzaldoMAZ/OIBSIP)
-
-**🛡️ Comprehensive Cybersecurity Internship Project**  
-*Demonstrating practical security skills through incident response simulation, threat analysis, and security documentation*
-
-</div>
-
----
-
-## 📈 Learning Journey
-
-```ascii
-🎯 Current Goals:
-├── 🔐 Advanced Penetration Testing
-├── ☁️  Cloud Security (AWS/Azure)
-├── 🏆 Cisco CCNA Certification
-└── 🛡️  Security+ Certification
-
-📚 Next Learning Path:
-├── Network Automation with Python
-├── Advanced Threat Hunting
-├── Kubernetes Security
-└── DevSecOps Practices
+🚀 Next
+├── Detection engineering (Sigma rules, ATT&CK coverage)
+├── Threat hunting in Sentinel and Splunk
+├── Cloud security (Azure)
+└── Identity threat detection and response (ITDR)
 ```
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
 <div align="center">
 
-**Always open to discussing:**
-- Network security challenges
-- Collaboration opportunities  
-- Industry best practices
-- Career advice and mentorship
+Open to **SOC Analyst, Security Analyst and IAM** roles and graduate programmes, and always keen to talk detection, incident response and identity security.
 
----
-
-*"In cybersecurity, the only constant is change. Stay curious, stay secure!"* 🔐
+*"Every alert tells a story. My job is to read it fast and read it right."* 🔐
 
 <img src="https://komarev.com/ghpvc/?username=AzaldoMAZ&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 
-</div>
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
