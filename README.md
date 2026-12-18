@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Cybersecurity+Analyst;SOC+%7C+Threat+Detection+%7C+Incident+Response;Identity+%26+Access+Management;Security%2B+%7C+ISC2+CC+%7C+SC-900+%7C+AZ-900)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Identity+%26+Access+Management+(IAM);Identity+Security+%7C+Least+Privilege+%7C+Zero+Trust;SOC+%7C+Threat+Detection+%7C+Incident+Response;Security%2B+%7C+ISC2+CC+%7C+SC-900+%7C+AZ-900)
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azaldo-mazibuko)
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AzaldoMAZ)
@@ -14,11 +14,11 @@
 
 ## 🛡️ About Me
 
-Cybersecurity analyst based in Johannesburg, focused on **security operations, threat detection and identity security**. I build hands-on SOC labs that simulate real attacks, detect them in a SIEM, automate the response and document every step the way an analyst would on the job.
+Identity and access management analyst based in Johannesburg. My focus is **IAM and identity security**: who has access, whether they should, and how to detect and fix it when they shouldn't. I back that with hands-on security operations work, building labs that simulate real attacks, detect them in a SIEM and document every step the way an analyst would on the job.
 
 - 💼 **Current role:** IAM and Application Security Analyst @ i-Curity Solutions
-- 🎓 **Studying:** BSc IT (Network Engineering), Richfield, final year (2026)
-- 🎯 **Focus:** SOC operations · Detection engineering · Incident response · IAM
+- 🎓 **Education:** BSc IT (Network Engineering), Richfield, completed 2026
+- 🎯 **Focus:** IAM · Access reviews and least privilege · Identity threat detection · SOC operations
 - 📚 **Next up:** Microsoft SC-200: Security Operations Analyst
 
 ---
@@ -43,17 +43,19 @@ Cybersecurity analyst based in Johannesburg, focused on **security operations, t
 
 <div align="center">
 
+### 🔐 Identity & Access
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![Aveksa](https://img.shields.io/badge/RSA_Aveksa-CC0000?style=for-the-badge)
+
 ### 🔎 SIEM, SOAR & Detection
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Suricata](https://img.shields.io/badge/Suricata_IDS-EF3B2D?style=for-the-badge)
 ![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Shuffle SOAR](https://img.shields.io/badge/Shuffle_SOAR-F85A3E?style=for-the-badge)
-
-### 🔐 Identity & Access
-![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
-![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![Aveksa](https://img.shields.io/badge/RSA_Aveksa-CC0000?style=for-the-badge)
 
 ### 🌐 Network Security & Analysis
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
@@ -80,14 +82,22 @@ Cybersecurity analyst based in Johannesburg, focused on **security operations, t
 
 ---
 
-## 🚩 Featured Security Projects
+## 🔐 Featured IAM Projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| 🤖 [**Least-Privilege Copilot**](https://github.com/AzaldoMAZ/least-privilege-copilot) | AI-assisted access reviewer for Microsoft Entra ID: calculates effective access through nested groups and app ownership, flags risky access with deterministic rules (8/8 planted issues caught, 0 false alarms), AI explains each finding, and fixes run only after human approval. Red-teamed against prompt injection and credential theft | Microsoft Entra ID · Microsoft Graph · Python · LLM |
+| 🔐 [**Auth0 IAM Security Lab**](https://github.com/AzaldoMAZ/Auth0-IAM-Security-Lab) | 10-part build: RBAC, JWT and PKCE auth, step-up MFA, anomaly detection, automated account containment, PII-masked incident reports, secret scanning in CI, NIST/ISO/CIS mapping | Auth0 · FastAPI · React · GitHub Actions |
+
+---
+
+## 🛡️ Featured Security Operations Projects
 
 | Project | What it shows | Stack |
 |---|---|---|
 | 🔍 [**Splunk SOC Detection Lab**](https://github.com/AzaldoMAZ/Splunk-SOC-Detection-Lab-) | Ran an attack chain from Kali (Nmap, SMB brute force, reverse shell, Mimikatz) and built Sysmon-based detections in Splunk; 5-panel SOC dashboard; Python IOC enrichment; mapped to MITRE ATT&CK | Splunk · Sysmon · Kali · Python |
 | ☁️ [**Azure SOC Lab: Brute-Force Detection & Automated Response**](https://github.com/AzaldoMAZ/Azure-SOC-Lab-Brute-Force-Detection-Automated-Response-) | ~1.2M real internet brute-force attempts captured; 3 KQL analytics rules grouped 1,819 alerts into 33 incidents; Logic App playbook notifies Teams and email | Microsoft Sentinel · KQL · Logic Apps |
 | 🎣 [**Phishing Analysis & Automated IR Lab**](https://github.com/AzaldoMAZ/-Phishing-Analysis-Automated-Incident-Response-Lab-) | .eml header analysis (SPF/DKIM/DMARC), IOC enrichment with VirusTotal, AbuseIPDB and URLScan, Flask triage console, Shuffle SOAR webhook enrichment, quishing research, NIST IR playbook | Splunk · Python · Flask · Shuffle |
-| 🔐 [**Auth0 IAM Security Lab**](https://github.com/AzaldoMAZ/Auth0-IAM-Security-Lab) | 10-part build: RBAC, JWT and PKCE auth, step-up MFA, anomaly detection, automated account containment, PII-masked incident reports, secret scanning in CI, NIST/ISO/CIS mapping | Auth0 · FastAPI · React · GitHub Actions |
 | 📡 [**Network Intrusion Detection (CodeAlpha)**](https://github.com/AzaldoMAZ/CodeAlpha_ProjectName-) | Suricata IDS deployment analysing 3,881 network events, plus Python packet capture | Suricata · Python |
 | 🛡️ [**Oasis Infobyte Security Internship**](https://github.com/AzaldoMAZ/Oasis-tasked-based-intern-projects) | Wireshark traffic capture, Nmap reconnaissance, SQL injection exploitation, incident response | Wireshark · Nmap · Kali |
 | 🌐 [**Network Security Labs**](https://github.com/AzaldoMAZ/Cisco-packet-tracer-projects-) | Segmented networks with VLANs, inter-VLAN routing, ACLs, NAT, OSPF and EIGRP | Cisco Packet Tracer |
@@ -136,10 +146,10 @@ graph LR
 └── 🛡️ Microsoft SC-200: Security Operations Analyst
 
 🚀 Next
-├── Detection engineering (Sigma rules, ATT&CK coverage)
-├── Threat hunting in Sentinel and Splunk
-├── Cloud security (Azure)
-└── Identity threat detection and response (ITDR)
+├── Identity threat detection and response (ITDR)
+├── Identity governance: access reviews, joiner-mover-leaver automation
+├── Zero Trust and Conditional Access in Entra ID
+└── Detection engineering and threat hunting (Sentinel, Splunk)
 ```
 
 ---
@@ -148,9 +158,9 @@ graph LR
 
 <div align="center">
 
-Open to **SOC Analyst, Security Analyst and IAM** roles and graduate programmes, and always keen to talk detection, incident response and identity security.
+Open to **IAM Analyst, Identity Security and SOC Analyst** roles and graduate programmes, and always keen to talk access governance, least privilege and identity threat detection.
 
-*"Every alert tells a story. My job is to read it fast and read it right."* 🔐
+*"Every identity is an attack surface. My job is to make sure each one has only the access it needs."* 🔐
 
 <img src="https://komarev.com/ghpvc/?username=AzaldoMAZ&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 
