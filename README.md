@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Identity+%26+Access+Management+(IAM);Identity+Security+%7C+Least+Privilege+%7C+Zero+Trust;SOC+%7C+Threat+Detection+%7C+Incident+Response;Security%2B+%7C+ISC2+CC+%7C+SC-900+%7C+AZ-900)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Identity+%26+Access+Management+(IAM);Identity+Security+%7C+Least+Privilege+%7C+Zero+Trust;SOC+%7C+Threat+Detection+%7C+Incident+Response;SC-300+%7C+SC-200+%7C+Security%2B+%7C+ISC2+CC)
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azaldo-mazibuko)
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AzaldoMAZ)
@@ -16,10 +16,20 @@
 
 Identity and access management analyst based in Johannesburg. My focus is **IAM and identity security**: who has access, whether they should, and how to detect and fix it when they shouldn't. I back that with hands-on security operations work, building labs that simulate real attacks, detect them in a SIEM and document every step the way an analyst would on the job.
 
-- 💼 **Current role:** IAM and Application Security Analyst @ i-Curity Solutions
+- 💼 **Current role:** Cybersecurity Analyst (IAM & Application Security) @ I'Curity Solutions
+- 🏅 **Certified:** Microsoft SC-300 Identity and Access Administrator · SC-200 Security Operations Analyst · CompTIA Security+
 - 🎓 **Education:** BSc IT (Network Engineering), Richfield, completed 2026
 - 🎯 **Focus:** IAM · Access reviews and least privilege · Identity threat detection · SOC operations
-- 📚 **Next up:** Microsoft SC-200: Security Operations Analyst
+
+---
+
+## 💼 Experience
+
+| Role | Organisation | Dates |
+|---|---|---|
+| **Cybersecurity Analyst**, IAM & Application Security | I'Curity Solutions · Midrand · Hybrid | Aug 2026 – present |
+| **Cybersecurity Analyst Trainee** | Cyber Simplified · Remote | Jul 2026 – present |
+| **Cybersecurity Analyst Intern** | Oasis Infobyte · Remote | Jul 2025 – Aug 2025 |
 
 ---
 
@@ -27,13 +37,15 @@ Identity and access management analyst based in Johannesburg. My focus is **IAM 
 
 <div align="center">
 
+![SC-300](https://img.shields.io/badge/Microsoft-SC--300_Identity_%26_Access_Administrator-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![SC-200](https://img.shields.io/badge/Microsoft-SC--200_Security_Operations_Analyst-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
 ![ISC2 CC](https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-1F7A3D?style=for-the-badge)
 ![SC-900](https://img.shields.io/badge/Microsoft-SC--900-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-**In progress:** Microsoft SC-200: Security Operations Analyst
+![TryHackMe](https://img.shields.io/badge/TryHackMe-Cyber_Security_101-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-OCI_AI_Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 </div>
 
@@ -143,7 +155,7 @@ graph LR
 
 ```text
 🎯 Now
-└── 🛡️ Microsoft SC-200: Security Operations Analyst
+└── 🔐 IAM and application security at I'Curity Solutions
 
 🚀 Next
 ├── Identity threat detection and response (ITDR)
